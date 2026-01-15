@@ -1,0 +1,151 @@
+{
+  "INDIA": [
+    {
+      "name": "Virat Kohli",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/253802.png",
+      "formats": {
+        "ODI": { "runs": 14085, "centuries": 53, "fifties": 76, "highest": 183, "wickets": 5 },
+        "TEST": { "runs": 9230, "centuries": 30, "fifties": 31, "highest": 254, "wickets": 0 },
+        "T20": { "runs": 4188, "centuries": 1, "fifties": 38, "highest": 122, "wickets": 4 }
+      }
+    },
+    {
+      "name": "Rohit Sharma",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/34102.png",
+      "formats": {
+        "ODI": { "runs": 9205, "centuries": 30, "fifties": 50, "highest": 264, "wickets": 8 },
+        "TEST": { "runs": 5370, "centuries": 12, "fifties": 34, "highest": 212, "wickets": 1 },
+        "T20": { "runs": 3730, "centuries": 4, "fifties": 28, "highest": 118, "wickets": 0 }
+      }
+    },
+    {
+      "name": "Sachin Tendulkar",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/35320.png",
+      "formats": {
+        "ODI": { "runs": 18426, "centuries": 49, "fifties": 96, "highest": 200, "wickets": 154 },
+        "TEST": { "runs": 15921, "centuries": 51, "fifties": 68, "highest": 248, "wickets": 46 },
+        "T20": { "runs": 10, "centuries": 0, "fifties": 0, "highest": 10, "wickets": 1 }
+      }
+    }
+  ],
+
+  "AUSTRALIA": [
+    {
+      "name": "Steve Smith",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/267192.png",
+      "formats": {
+        "ODI": { "runs": 4378, "centuries": 9, "fifties": 26, "highest": 164, "wickets": 0 },
+        "TEST": { "runs": 9378, "centuries": 37, "fifties": 47, "highest": 239, "wickets": 0 },
+        "T20": { "runs": 1922, "centuries": 0, "fifties": 10, "highest": 89, "wickets": 0 }
+      }
+    },
+    {
+      "name": "David Warner",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/219889.png",
+      "formats": {
+        "ODI": { "runs": 5990, "centuries": 14, "fifties": 40, "highest": 179, "wickets": 0 },
+        "TEST": { "runs": 8155, "centuries": 24, "fifties": 38, "highest": 335, "wickets": 0 },
+        "T20": { "runs": 3337, "centuries": 0, "fifties": 27, "highest": 100, "wickets": 0 }
+      }
+    },
+    {
+      "name": "Ricky Ponting",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/35390.png",
+      "formats": {
+        "ODI": { "runs": 13704, "centuries": 30, "fifties": 82, "highest": 164, "wickets": 3 },
+        "TEST": { "runs": 13378, "centuries": 41, "fifties": 62, "highest": 257, "wickets": 5 },
+        "T20": { "runs": 401, "centuries": 0, "fifties": 2, "highest": 98, "wickets": 0 }
+      }
+    }
+  ],
+
+  "ENGLAND": [
+    {
+      "name": "Joe Root",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/3036692.png",
+      "formats": {
+        "ODI": { "runs": 6231, "centuries": 16, "fifties": 36, "highest": 133, "wickets": 22 },
+        "TEST": { "runs": 10871, "centuries": 28, "fifties": 64, "highest": 254, "wickets": 15 },
+        "T20": { "runs": 2664, "centuries": 0, "fifties": 20, "highest": 85, "wickets": 5 }
+      }
+    },
+    {
+      "name": "Ben Stokes",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/311158.png",
+      "formats": {
+        "ODI": { "runs": 3463, "centuries": 5, "fifties": 21, "highest": 102, "wickets": 74 },
+        "TEST": { "runs": 6281, "centuries": 13, "fifties": 32, "highest": 258, "wickets": 198 },
+        "T20": { "runs": 585, "centuries": 0, "fifties": 2, "highest": 47, "wickets": 26 }
+      }
+    },
+    {
+      "name": "Alastair Cook",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/11728.png",
+      "formats": {
+        "ODI": { "runs": 3204, "centuries": 5, "fifties": 19, "highest": 137, "wickets": 0 },
+        "TEST": { "runs": 12472, "centuries": 33, "fifties": 57, "highest": 294, "wickets": 1 },
+        "T20": { "runs": 61, "centuries": 0, "fifties": 0, "highest": 26, "wickets": 0 }
+      }
+    }
+  ],
+
+  "SOUTH_AFRICA": [
+    {
+      "name": "AB de Villiers",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/44936.png",
+      "formats": {
+        "ODI": { "runs": 9577, "centuries": 25, "fifties": 53, "highest": 176, "wickets": 2 },
+        "TEST": { "runs": 8765, "centuries": 22, "fifties": 46, "highest": 278, "wickets": 2 },
+        "T20": { "runs": 1672, "centuries": 0, "fifties": 10, "highest": 79, "wickets": 0 }
+      }
+    },
+    {
+      "name": "Jacques Kallis",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/45789.png",
+      "formats": {
+        "ODI": { "runs": 11579, "centuries": 17, "fifties": 86, "highest": 139, "wickets": 273 },
+        "TEST": { "runs": 13289, "centuries": 45, "fifties": 58, "highest": 224, "wickets": 292 },
+        "T20": { "runs": 666, "centuries": 0, "fifties": 4, "highest": 73, "wickets": 12 }
+      }
+    },
+    {
+      "name": "Kagiso Rabada",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/550215.png",
+      "formats": {
+        "ODI": { "runs": 217, "centuries": 0, "fifties": 0, "highest": 31, "wickets": 157 },
+        "TEST": { "runs": 878, "centuries": 0, "fifties": 2, "highest": 40, "wickets": 291 },
+        "T20": { "runs": 191, "centuries": 0, "fifties": 0, "highest": 30, "wickets": 71 }
+      }
+    }
+  ],
+
+  "NEW_ZEALAND": [
+    {
+      "name": "Kane Williamson",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/277906.png",
+      "formats": {
+        "ODI": { "runs": 6554, "centuries": 13, "fifties": 42, "highest": 148, "wickets": 37 },
+        "TEST": { "runs": 8743, "centuries": 30, "fifties": 34, "highest": 251, "wickets": 29 },
+        "T20": { "runs": 2464, "centuries": 0, "fifties": 18, "highest": 95, "wickets": 6 }
+      }
+    },
+    {
+      "name": "Ross Taylor",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/38699.png",
+      "formats": {
+        "ODI": { "runs": 8607, "centuries": 21, "fifties": 51, "highest": 181, "wickets": 1 },
+        "TEST": { "runs": 7683, "centuries": 19, "fifties": 40, "highest": 290, "wickets": 0 },
+        "T20": { "runs": 1909, "centuries": 0, "fifties": 7, "highest": 63, "wickets": 0 }
+      }
+    },
+    {
+      "name": "Brendon McCullum",
+      "image": "https://a.espncdn.com/combiner/i?img=/i/headshots/cricket/players/37737.png",
+      "formats": {
+        "ODI": { "runs": 6083, "centuries": 5, "fifties": 30, "highest": 166, "wickets": 0 },
+        "TEST": { "runs": 6453, "centuries": 12, "fifties": 31, "highest": 302, "wickets": 0 },
+        "T20": { "runs": 2140, "centuries": 2, "fifties": 13, "highest": 123, "wickets": 0 }
+      }
+    }
+  ]
+}
